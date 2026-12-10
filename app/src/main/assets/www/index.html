@@ -1,0 +1,145 @@
+<!-- AppForge Pro | nova ai starter v0 1 | com.appforge.novaaistarterv01 | v1.0.0 (Build 1) -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="NOVA AI conversational assistant">
+  <link rel="manifest" href="manifest.webmanifest">
+  <style>
+:root{color-scheme:dark;--bg:#0c111b;--panel:#111927;--panel2:#172235;--line:#263449;--text:#edf2fa;--muted:#98a7bb;--accent:#8c9cff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.app{min-height:100dvh;display:flex}.sidebar{width:250px;background:#0f1724;border-right:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;flex-shrink:0}
+.brand{display:flex;align-items:center;gap:11px;padding:3px 7px 27px}.brand-mark{height:38px;width:38px;border-radius:13px;background:linear-gradient(145deg,#a9b5ff,#6b77d9);color:#111827;display:grid;place-items:center;font-weight:900;font-size:20px}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:1px}
+.new-chat{background:#202d42;border:1px solid #34445e;color:var(--text);border-radius:11px;padding:12px;text-align:left;font:inherit;cursor:pointer}.side-label{font-size:10px;letter-spacing:1.5px;color:#718198;margin:29px 8px 10px}.side-note{font-size:12px;color:#8291a6;padding:0 8px}.sidebar-bottom{margin-top:auto;color:#63728a;font-size:11px;padding:8px}
+.main{flex:1;min-width:0;display:flex;flex-direction:column;min-height:100dvh}.topbar{height:65px;border-bottom:1px solid rgba(38,52,73,.7);display:flex;align-items:center;justify-content:space-between;padding:0 28px}.model-pill{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:6px 11px}.model-pill i{display:inline-block;width:7px;height:7px;background:#6fd6a0;border-radius:50%;margin-right:6px}.menu,.mobile-brand{display:none}
+.conversation{flex:1;width:100%;max-width:900px;margin:0 auto;padding:30px 30px 12px;overflow-y:auto}.welcome{min-height:65vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px 0}.orb{width:66px;height:66px;border-radius:24px;background:radial-gradient(circle at 35% 25%,#dce1ff,#7886e7 45%,#333e7a);display:grid;place-items:center;box-shadow:0 0 65px #6878e633;margin-bottom:24px}.orb span{font-size:28px;color:white}.eyebrow{font-size:10px;letter-spacing:2px;color:#9ba9ff;margin:0 0 12px}.welcome h1{font-size:clamp(32px,5vw,48px);line-height:1.12;letter-spacing:-1.7px;margin:0}.welcome-sub{color:var(--muted);font-size:14px;margin:15px 0 28px}.suggestions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:min(100%,540px);text-align:left}.suggestion{background:#121d2d;border:1px solid var(--line);border-radius:13px;padding:14px;color:var(--text);cursor:pointer;text-align:left}.suggestion:hover{border-color:#6574bd}.suggestion b,.suggestion small{display:block}.suggestion b{font-size:12px}.suggestion small{color:var(--muted);font-size:11px;margin-top:4px}
+.messages{display:flex;flex-direction:column;gap:20px;padding:8px 0 28px}.message{display:flex;gap:12px;align-items:flex-start}.avatar{width:29px;height:29px;border-radius:10px;background:#26334b;display:grid;place-items:center;flex-shrink:0;font-size:12px}.message.user .avatar{background:#35416b}.bubble{max-width: min(760px,calc(100% - 42px));white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;padding:3px 0}.message.assistant .bubble{color:#d9e1ed}.typing{color:var(--muted);font-size:13px}
+.composer-wrap{width:100%;max-width:900px;margin:0 auto;padding:12px 30px 18px}.composer{display:flex;align-items:flex-end;gap:10px;background:#151f30;border:1px solid #34445b;border-radius:17px;padding:10px 11px 10px 17px;box-shadow:0 10px 35px #0003}.composer:focus-within{border-color:#7987d6}textarea{flex:1;resize:none;max-height:160px;min-height:26px;border:0;outline:0;background:transparent;color:var(--text);font:14px/1.5 inherit;padding:4px 0}textarea::placeholder{color:#7f8da2}.send{width:34px;height:34px;border:0;border-radius:11px;background:#aab4ff;color:#10172a;font-size:22px;cursor:pointer}.send:disabled{opacity:.4}.disclaimer{text-align:center;color:#718097;font-size:10px;margin:9px 0 0}
+@media(max-width:700px){.sidebar{position:fixed;z-index:5;inset:0 auto 0 0;transform:translateX(-102%);transition:transform .2s;box-shadow:20px 0 50px #0007}.sidebar.open{transform:translateX(0)}.topbar{height:56px;padding:0 15px}.menu{display:block;background:none;border:0;color:var(--text);font-size:20px}.mobile-brand{display:block;font-weight:800;letter-spacing:1px}.mobile-brand span{color:#aab4ff}.model-pill{font-size:9px;padding:5px 8px}.conversation{padding:18px 17px 10px}.welcome{min-height:66vh}.welcome h1{font-size:35px}.welcome-sub{max-width:280px}.suggestions{gap:8px}.suggestion{padding:12px}.composer-wrap{padding:8px 12px 13px}.disclaimer{font-size:9px}}
+
+</style>
+  <title>NOVA AI</title>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">N</div><div><b>NOVA AI</b><small>Personal assistant</small></div></div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="side-label">YOUR SPACE</div>
+      <div class="side-note">Your conversations stay in this browser in this starter version.</div>
+      <div class="sidebar-bottom">Prototype · v0.1</div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div class="mobile-brand">NOVA <span>AI</span></div>
+        <div class="model-pill"><i></i> Open-source model · configured backend</div>
+      </header>
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="orb"><span>✦</span></div>
+          <p class="eyebrow">YOUR AI WORKSPACE</p>
+          <h1>What can I help<br>you with today?</h1>
+          <p class="welcome-sub">Ask a question, explore an idea, or work through a problem.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple Hindi."><b>✧ Learn something</b><small>Explain a topic simply</small></button>
+            <button class="suggestion" data-prompt="Help me plan and organize a project."><b>⌘ Plan a project</b><small>Turn an idea into steps</small></button>
+            <button class="suggestion" data-prompt="Help me understand and debug this code."><b>{ } Write code</b><small>Build and debug software</small></button>
+            <button class="suggestion" data-prompt="Summarize this text clearly."><b>▤ Summarize</b><small>Find the important points</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Message NOVA AI..." aria-label="Message NOVA AI"></textarea>
+          <button class="send" id="sendBtn" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <p class="disclaimer">NOVA can make mistakes. Verify important information.</p>
+      </footer>
+    </main>
+  </div>
+  <script>
+// Use a relative path when frontend and backend share one domain.
+// For separate hosting, replace with your HTTPS backend URL.
+window.NOVA_CONFIG = {
+  API_BASE: "http://localhost:8000"
+};
+
+</script>
+  <script>
+const API_BASE = (window.NOVA_CONFIG && window.NOVA_CONFIG.API_BASE || "").replace(/\/$/, "");
+const form = document.getElementById("chatForm");
+const input = document.getElementById("prompt");
+const messagesEl = document.getElementById("messages");
+const welcome = document.getElementById("welcome");
+const sendBtn = document.getElementById("sendBtn");
+let history = [];
+
+function addMessage(role, content) {
+  welcome.style.display = "none";
+  const row = document.createElement("div");
+  row.className = `message ${role}`;
+  const avatar = document.createElement("div");
+  avatar.className = "avatar";
+  avatar.textContent = role === "user" ? "Y" : "N";
+  const bubble = document.createElement("div");
+  bubble.className = "bubble";
+  // textContent prevents model output from being interpreted as HTML.
+  bubble.textContent = content;
+  row.append(avatar, bubble);
+  messagesEl.appendChild(row);
+  messagesEl.scrollTop = messagesEl.scrollHeight;
+  return bubble;
+}
+
+async function sendMessage(text) {
+  const clean = text.trim();
+  if (!clean || sendBtn.disabled) return;
+  addMessage("user", clean);
+  history.push({ role: "user", content: clean });
+  input.value = "";
+  input.style.height = "auto";
+  sendBtn.disabled = true;
+  const answer = addMessage("assistant", "NOVA is thinking…");
+  answer.classList.add("typing");
+  try {
+    const response = await fetch(`${API_BASE}/api/chat`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ messages: history })
+    });
+    if (!response.ok) {
+      const detail = await response.text();
+      throw new Error(detail || `Request failed (${response.status})`);
+    }
+    const data = await response.json();
+    const reply = data.reply || "The model returned an empty response.";
+    answer.textContent = reply;
+    answer.classList.remove("typing");
+    history.push({ role: "assistant", content: reply });
+  } catch (err) {
+    answer.textContent = `Connection error: ${err.message}. Check that the backend and model endpoint are running.`;
+    answer.classList.remove("typing");
+    // Keep history user turn; user can retry after fixing the connection.
+  } finally {
+    sendBtn.disabled = false;
+    input.focus();
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+}
+form.addEventListener("submit", e => { e.preventDefault(); sendMessage(input.value); });
+input.addEventListener("input", () => { input.style.height = "auto"; input.style.height = `${Math.min(input.scrollHeight,160)}px`; });
+document.querySelectorAll(".suggestion").forEach(btn => btn.addEventListener("click", () => sendMessage(btn.dataset.prompt)));
+document.getElementById("newChat").addEventListener("click", () => {
+  history = []; messagesEl.replaceChildren(); welcome.style.display = "flex";
+  document.getElementById("sidebar").classList.remove("open");
+});
+document.getElementById("menuBtn").addEventListener("click", () => document.getElementById("sidebar").classList.toggle("open"));
+if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+
+</script>
+</body>
+</html>
