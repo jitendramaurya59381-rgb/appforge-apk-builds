@@ -1,0 +1,17 @@
+plugins {
+    id "com.android.application"
+}
+android {
+    namespace "com.appforge.novaaistarterv01"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.appforge.novaaistarterv01"
+        minSdk 22
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+    buildTypes {
+        release { minifyEnabled false }
+    }
+}
